@@ -6,6 +6,9 @@
   <meta name="description" content="Jiron Technology: Servicio Técnico Especializado en Somotillo. Reparación de celulares, cambio de pantalla, software, sistemas de ventas y apps personalizadas.">
   <title>Jiron Technology | Servicio Técnico Especializado</title>
   <meta name="theme-color" content="#0d1d24">
+  
+  <!-- Soluciona problemas de referrer con YouTube -->
+  <meta name="referrer" content="strict-origin-when-cross-origin">
 
   <!-- Open Graph -->
   <meta property="og:type" content="website">
@@ -55,7 +58,6 @@
 
       <h1>JIRON TECHNOLOGY</h1>
       
-      <!-- Gancho de 3 segundos (Punto 2) -->
       <p class="subtitle" style="font-size: 1.05rem; font-weight: 600; color: #ffffff; margin-bottom: 6px; line-height: 1.3;">
         ¿Celular pegado en el logo, pantalla rota o cuenta bloqueada?
       </p>
@@ -68,7 +70,6 @@
         <span id="statusText">ABIERTO AHORA (9:00 AM - 5:00 PM)</span>
       </div>
 
-      <!-- Quick pills sin botón repetido de cotizar -->
       <div class="quick-pills">
         <a href="https://maps.app.goo.gl/etKTGxMvN7cHT2bD7" target="_blank" rel="noopener noreferrer" class="pill" aria-label="Ver ubicación en Google Maps">
           <i class="fa-solid fa-location-dot"></i> Mercado San Lorenzo
@@ -215,17 +216,16 @@
       </button>
     </section>
 
-    <!-- VIDEO DE YOUTUBE -->
+    <!-- VIDEO DE YOUTUBE (CON CARGA INTELIGENTE) -->
     <section class="section-card">
       <h2 class="section-title"><i class="fa-brands fa-youtube"></i> Mira mi último Short</h2>
       
-      <div class="video-box">
-        <iframe 
-          src="https://www.youtube.com/embed/mm_abn8aLI0?autoplay=1&mute=1&loop=1&playlist=mm_abn8aLI0&rel=0" 
-          title="Último Short de Jiron Technology" 
-          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
-          allowfullscreen>
-        </iframe>
+      <!-- Contenedor que usa la miniatura como fondo -->
+      <div class="video-box" id="videoWrapper" onclick="cargarVideo()">
+        <img src="https://img.youtube.com/vi/11lGYAuYMhk/maxresdefault.jpg" alt="Protectores iPhone" class="video-thumbnail" onerror="this.src='https://img.youtube.com/vi/11lGYAuYMhk/hqdefault.jpg'">
+        <div class="play-button">
+          <i class="fa-solid fa-play"></i>
+        </div>
       </div>
       
       <a href="https://youtube.com/@alvarojiron" target="_blank" rel="noopener noreferrer" class="yt-fallback">

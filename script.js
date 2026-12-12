@@ -3,6 +3,7 @@
 // =========================================
 const TELEFONO = "50587241362"; 
 const NOMBRE_NEGOCIO = "Jiron Technology";
+const VIDEO_ID = "11lGYAuYMhk"; // ID del último video
 
 // =========================================
 // 1. HORARIO DE APERTURA
@@ -18,7 +19,6 @@ function actualizarEstado() {
   const minutos = ahora.getMinutes();
   const horaDecimal = hora + minutos / 60;
 
-  // Horario: Lunes a Sábado, 9:00 AM - 5:00 PM (17.0)
   const esDiaLaboral = dia >= 1 && dia <= 6;
   const esHoraLaboral = horaDecimal >= 9 && horaDecimal < 17;
 
@@ -114,12 +114,58 @@ function showToast(message) {
 }
 
 // =========================================
-// 6. INICIALIZACIÓN
+// 6. REPRODUCTOR DE VIDEO INTELIGENTE
+// =========================================
+function cargarVideo() {
+  const wrapper = document.getElementById('videoWrapper');
+  if (!wrapper || wrapper.dataset.cargado === "true") return;
+
+  // Insertamos el iframe
+  wrapper.innerHTML = `
+    <iframe 
+      src="https://www.youtube.com/embed/${VIDEO_ID}?autoplay=1&rel=0" 
+      title="Último Short de Jiron Technology" 
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+      allowfullscreen>
+    </iframe>
+  `;
+  wrapper.dataset.cargado = "true";
+  wrapper.style.cursor = 'default';
+}
+
+// =========================================
+// 7. INICIALIZACIÓN Y OBSERVADORES
 // =========================================
 document.addEventListener('DOMContentLoaded', () => {
+  // Año dinámico
   const yearSpan = document.getElementById('year');
   if (yearSpan) yearSpan.textContent = new Date().getFullYear();
 
+  // Estado de apertura
   actualizarEstado();
   setInterval(actualizarEstado, 60000);
+
+  // --- Lógica del Video ---
+  const videoWrapper = document.getElementById('videoWrapper');
+  
+  if (videoWrapper) {
+    // 1. Hover en PC (Mouse)
+    const isDesktop = window.matchMedia('(hover: hover)').matches;
+    if (isDesktop) {
+      videoWrapper.addEventListener('mouseenter', cargarVideo);
+    }
+
+    // 2. Scroll en Móvil (Intersection Observer)
+    // Detecta cuando el video aparece en pantalla al hacer scroll
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          cargarVideo();
+          observer.unobserve(videoWrapper); // Solo se carga una vez
+        }
+      });
+    }, { threshold: 0.5 }); // Se activa cuando el 50% del video es visible
+
+    observer.observe(videoWrapper);
+  }
 });
