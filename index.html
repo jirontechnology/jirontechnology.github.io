@@ -6,8 +6,6 @@
   <meta name="description" content="Jiron Technology: Servicio Técnico Especializado en Somotillo. Reparación de celulares, cambio de pantalla, software, sistemas de ventas y apps personalizadas.">
   <title>Jiron Technology | Servicio Técnico Especializado</title>
   <meta name="theme-color" content="#0d1d24">
-  
-  <!-- Soluciona problemas de referrer con YouTube -->
   <meta name="referrer" content="strict-origin-when-cross-origin">
 
   <!-- Open Graph -->
@@ -50,14 +48,14 @@
 
   <main class="container">
 
-    <!-- ENCABEZADO CON LOGO OFICIAL Y GANCHO DE 3 SEGUNDOS -->
+    <!-- ENCABEZADO -->
     <header class="header">
       <div class="logo-frame">
         <img src="logo.webp" alt="Logo oficial de Jiron Technology Somotillo" class="logo-img" width="136" height="136">
       </div>
 
       <h1>JIRON TECHNOLOGY</h1>
-      
+
       <p class="subtitle" style="font-size: 1.05rem; font-weight: 600; color: #ffffff; margin-bottom: 6px; line-height: 1.3;">
         ¿Celular pegado en el logo, pantalla rota o cuenta bloqueada?
       </p>
@@ -83,60 +81,79 @@
       </div>
     </header>
 
-    <!-- NUESTROS SERVICIOS (HARDWARE) -->
+    <!-- SERVICIOS HARDWARE -->
     <section class="section-card">
       <h2 class="section-title"><i class="fa-solid fa-screwdriver-wrench"></i> Reparación de Celulares</h2>
       <div class="services-grid">
-        <div class="service-item" role="button" tabindex="0" onclick="selectService('Reparación de Celulares')" onkeypress="if(event.key==='Enter') selectService('Reparación de Celulares')">
+        <div class="service-item" role="button" tabindex="0"
+             onclick="selectService('Reparación de Celulares')"
+             onkeypress="if(event.key==='Enter'||event.key===' ') selectService('Reparación de Celulares')">
           <img src="reparacion.webp" alt="Reparación de celulares" class="service-thumb" loading="lazy" width="300" height="169">
           <div class="service-label">Reparación General</div>
         </div>
-        <div class="service-item" role="button" tabindex="0" onclick="selectService('Cambio de Pantalla')" onkeypress="if(event.key==='Enter') selectService('Cambio de Pantalla')">
+
+        <div class="service-item" role="button" tabindex="0"
+             onclick="selectService('Cambio de Pantalla')"
+             onkeypress="if(event.key==='Enter'||event.key===' ') selectService('Cambio de Pantalla')">
           <img src="pantalla.webp" alt="Cambio de pantalla" class="service-thumb" loading="lazy" width="300" height="169">
           <div class="service-label">Cambio de Pantalla</div>
         </div>
-        <div class="service-item" role="button" tabindex="0" onclick="selectService('Cambio de Puerto de Carga (V8 / Tipo C)')" onkeypress="if(event.key==='Enter') selectService('Cambio de Puerto de Carga (V8 / Tipo C)')">
+
+        <div class="service-item" role="button" tabindex="0"
+             onclick="selectService('Cambio de Puerto de Carga (V8 / Tipo C)')"
+             onkeypress="if(event.key==='Enter'||event.key===' ') selectService('Cambio de Puerto de Carga (V8 / Tipo C)')">
           <img src="desbloqueo.webp" alt="Cambio de puerto de carga" class="service-thumb" loading="lazy" width="300" height="169">
           <div class="service-label">Puertos de Carga (V8 / Tipo C)</div>
         </div>
-        <div class="service-item" role="button" tabindex="0" onclick="selectService('Flasheo de Sistema / Celular pegado en el logo')" onkeypress="if(event.key==='Enter') selectService('Flasheo de Sistema / Celular pegado en el logo')">
+
+        <div class="service-item" role="button" tabindex="0"
+             onclick="selectService('Flasheo de Sistema / Celular pegado en el logo')"
+             onkeypress="if(event.key==='Enter'||event.key===' ') selectService('Flasheo de Sistema / Celular pegado en el logo')">
           <img src="software.webp" alt="Flasheo y software" class="service-thumb" loading="lazy" width="300" height="169">
           <div class="service-label">Flasheo (Pegado en Logo)</div>
         </div>
       </div>
     </section>
 
-    <!-- SERVICIOS DE SOFTWARE Y SISTEMAS -->
+    <!-- SERVICIOS SOFTWARE -->
     <section class="section-card">
       <h2 class="section-title"><i class="fa-solid fa-laptop-code"></i> Sistemas y Software</h2>
       <p class="quote-desc">Lleva tu negocio al siguiente nivel con nuestras soluciones digitales.</p>
-      
+
       <div class="software-list">
-        <div class="software-item" onclick="selectService('Sistema de Ventas CobraFácil')">
+        <div class="software-item" role="button" tabindex="0"
+             onclick="selectService('Sistema de Ventas CobraFácil')"
+             onkeypress="if(event.key==='Enter'||event.key===' ') selectService('Sistema de Ventas CobraFácil')">
           <i class="fa-solid fa-cash-register"></i>
           <div>
             <strong>Sistema de Ventas CobraFácil</strong>
             <span>Control total de tus ventas e inventario.</span>
           </div>
         </div>
-        
-        <div class="software-item" onclick="selectService('Sistema de Ventas Sigestore')">
+
+        <div class="software-item" role="button" tabindex="0"
+             onclick="selectService('Sistema de Ventas Sigestore')"
+             onkeypress="if(event.key==='Enter'||event.key===' ') selectService('Sistema de Ventas Sigestore')">
           <i class="fa-solid fa-store"></i>
           <div>
             <strong>Sistema de Ventas Sigestore</strong>
             <span>Gestión eficiente para tu negocio o tienda.</span>
           </div>
         </div>
-        
-        <div class="software-item" onclick="selectService('Tarjetas de Fidelidad Personalizadas')">
+
+        <div class="software-item" role="button" tabindex="0"
+             onclick="selectService('Tarjetas de Fidelidad Personalizadas')"
+             onkeypress="if(event.key==='Enter'||event.key===' ') selectService('Tarjetas de Fidelidad Personalizadas')">
           <i class="fa-solid fa-id-card"></i>
           <div>
             <strong>Tarjetas de Fidelidad</strong>
             <span>Fideliza a tus clientes y aumenta tus ventas.</span>
           </div>
         </div>
-        
-        <div class="software-item" onclick="selectService('Desarrollo de Apps Personalizadas')">
+
+        <div class="software-item" role="button" tabindex="0"
+             onclick="selectService('Desarrollo de Apps Personalizadas')"
+             onkeypress="if(event.key==='Enter'||event.key===' ') selectService('Desarrollo de Apps Personalizadas')">
           <i class="fa-solid fa-mobile-screen-button"></i>
           <div>
             <strong>Apps Personalizadas</strong>
@@ -146,59 +163,49 @@
       </div>
     </section>
 
-    <!-- TESTIMONIOS / CASOS DE ÉXITO -->
+    <!-- TESTIMONIOS -->
     <section class="section-card">
       <h2 class="section-title"><i class="fa-solid fa-star"></i> Lo que dicen nuestros clientes</h2>
       <p class="quote-desc">Casos reales de reparaciones exitosas en Somotillo.</p>
-      
+
       <div class="testimonials-grid">
         <div class="testimonial-item">
-          <div class="testimonial-stars">
-            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
-          </div>
+          <div class="testimonial-stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
           <p class="testimonial-text">"Tenía un Samsung pegado en el logo y no pasaba de ahí. Me lo flashearon rapidísimo y recuperé todas mis fotos."</p>
           <p class="testimonial-author">- Carlos M. (Samsung)</p>
         </div>
 
         <div class="testimonial-item">
-          <div class="testimonial-stars">
-            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
-          </div>
+          <div class="testimonial-stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
           <p class="testimonial-text">"Me ayudaron a eliminar la cuenta de Google de un Tecno que compré de segunda mano. Súper recomendados."</p>
           <p class="testimonial-author">- María L. (Tecno)</p>
         </div>
 
         <div class="testimonial-item">
-          <div class="testimonial-stars">
-            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
-          </div>
+          <div class="testimonial-stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
           <p class="testimonial-text">"Le cambiaron la pantalla a mi Infinix y quedó como nueva. El precio fue muy justo y rápido."</p>
           <p class="testimonial-author">- José R. (Infinix)</p>
         </div>
 
         <div class="testimonial-item">
-          <div class="testimonial-stars">
-            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
-          </div>
+          <div class="testimonial-stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
           <p class="testimonial-text">"Mi celular no cargaba nada. Le cambiaron el puerto de carga Tipo C y ahora carga perfecto."</p>
           <p class="testimonial-author">- Ana P. (Tipo C)</p>
         </div>
-        
+
         <div class="testimonial-item">
-          <div class="testimonial-stars">
-            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
-          </div>
+          <div class="testimonial-stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
           <p class="testimonial-text">"Le cambiaron el puerto V8 a un celular viejito que uso de repuesto. Excelente servicio técnico."</p>
           <p class="testimonial-author">- Luis G. (Puerto V8)</p>
         </div>
       </div>
     </section>
 
-    <!-- COTIZADOR RÁPIDO -->
+    <!-- COTIZADOR -->
     <section class="section-card">
       <h2 class="section-title"><i class="fa-solid fa-calculator"></i> Cotizador Rápido</h2>
       <p class="quote-desc">Selecciona la marca y escribe el modelo de tu celular para darte un precio estimado al instante.</p>
-      
+
       <div class="chips" id="brandChips">
         <button type="button" class="chip active" onclick="selectBrand(this, 'Samsung')">Samsung</button>
         <button type="button" class="chip" onclick="selectBrand(this, 'iPhone')">iPhone</button>
@@ -210,49 +217,54 @@
       </div>
 
       <input type="text" class="model-input" id="modelInput" placeholder="Ej: Galaxy S21, iPhone 13, Redmi Note 10..." aria-label="Modelo del celular">
-      
+
       <button class="btn whatsapp" onclick="enviarCotizacion()" aria-label="Cotizar por WhatsApp">
         <i class="fa-brands fa-whatsapp"></i> Cotizar por WhatsApp
       </button>
     </section>
 
-    <!-- VIDEO DE YOUTUBE (CON CARGA INTELIGENTE) -->
+    <!-- VIDEO DE YOUTUBE (AUTOMÁTICO + RESPALDO) -->
     <section class="section-card">
       <h2 class="section-title"><i class="fa-brands fa-youtube"></i> Mira mi último Short</h2>
-      
-      <!-- Contenedor que usa la miniatura como fondo -->
-      <div class="video-box" id="videoWrapper" onclick="cargarVideo()">
-        <img src="https://img.youtube.com/vi/11lGYAuYMhk/maxresdefault.jpg" alt="Protectores iPhone" class="video-thumbnail" onerror="this.src='https://img.youtube.com/vi/11lGYAuYMhk/hqdefault.jpg'">
-        <div class="play-button">
+
+      <div class="video-box" id="videoWrapper" onclick="cargarVideo()"
+           role="button" tabindex="0"
+           onkeypress="if(event.key==='Enter'||event.key===' ') cargarVideo()">
+        <img id="videoThumb"
+             src="https://img.youtube.com/vi/11lGYAuYMhk/hqdefault.jpg"
+             alt="Último video de Jiron Technology"
+             class="video-thumbnail"
+             onerror="this.onerror=null;this.src='https://img.youtube.com/vi/11lGYAuYMhk/mqdefault.jpg';">
+        <div class="play-button" aria-hidden="true">
           <i class="fa-solid fa-play"></i>
         </div>
       </div>
-      
-      <a href="https://youtube.com/@alvarojiron" target="_blank" rel="noopener noreferrer" class="yt-fallback">
+
+      <a id="ytLink" href="https://youtube.com/@alvarojiron" target="_blank" rel="noopener noreferrer" class="yt-fallback">
         Ver más videos en YouTube <i class="fa-solid fa-arrow-up-right-from-square"></i>
       </a>
     </section>
 
-    <!-- REDES SOCIALES Y CONTACTO -->
+    <!-- REDES Y CONTACTO -->
     <section class="section-card">
       <h2 class="section-title"><i class="fa-solid fa-share-nodes"></i> Síguenos y Contáctanos</h2>
-      
+
       <a href="https://wa.me/50587241362?text=Hola%20Jiron%20Technology,%20necesito%20una%20reparaci%C3%B3n." target="_blank" rel="noopener noreferrer" class="btn whatsapp">
         <i class="fa-brands fa-whatsapp"></i> WhatsApp Directo
       </a>
-      
+
       <a href="https://t.me/JTBsomotillo" target="_blank" rel="noopener noreferrer" class="btn telegram">
         <i class="fa-brands fa-telegram"></i> Telegram
       </a>
-      
+
       <a href="https://youtube.com/@alvarojiron" target="_blank" rel="noopener noreferrer" class="btn youtube">
         <i class="fa-brands fa-youtube"></i> YouTube
       </a>
-      
+
       <a href="https://www.tiktok.com/@alvarojiron1" target="_blank" rel="noopener noreferrer" class="btn tiktok">
         <i class="fa-brands fa-tiktok"></i> TikTok
       </a>
-      
+
       <a href="https://maps.app.goo.gl/etKTGxMvN7cHT2bD7" target="_blank" rel="noopener noreferrer" class="btn maps">
         <i class="fa-solid fa-map-location-dot"></i> Cómo Llegar
       </a>
@@ -263,8 +275,9 @@
       <p>&copy; <span id="year"></span> Jiron Technology. Todos los derechos reservados.</p>
       <p>Somotillo, Chinandega, Nicaragua.</p>
       <p style="margin-top: 10px; font-size: 0.8rem; color: #94a3b8;">
-        Creado por 
-        <a href="https://wa.me/50587241362" target="_blank" rel="noopener noreferrer" style="color: var(--primary); font-weight: 700; text-decoration: none; text-shadow: 0 0 8px rgba(0, 212, 255, 0.4); transition: color 0.2s;">
+        Creado por
+        <a href="https://wa.me/50587241362" target="_blank" rel="noopener noreferrer"
+           style="color: var(--primary); font-weight: 700; text-decoration: none; text-shadow: 0 0 8px rgba(0, 212, 255, 0.4);">
           Alvaro Jiron
         </a>
       </p>
@@ -272,9 +285,7 @@
 
   </main>
 
-  <!-- Toast de Notificación -->
   <div id="toast" class="toast" role="alert" aria-live="polite"></div>
-
   <script src="script.js"></script>
 </body>
 </html>
